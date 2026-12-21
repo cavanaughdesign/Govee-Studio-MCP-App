@@ -1,6 +1,6 @@
 {
     "mcpServers": {
-        "govee": {
+        "govee-studio": {
             "command": "node",
             "args": [
                 "C:/path/govee-mcp-main/dist/server.js"

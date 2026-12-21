@@ -1,4 +1,4 @@
-# Govee MCP Server v2
+# Govee Studio MCP App
 
 Control Govee lights and appliances from any MCP client, with a built-in interactive **Govee Studio** UI.
 

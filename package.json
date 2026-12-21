@@ -1,5 +1,5 @@
 {
-  "name": "govee-mcp-server",
+  "name": "govee-studio-mcp-app",
   "version": "2.0.0",
   "description": "MCP v2 (2026-07-28) server and unified Govee Studio MCP App for controlling Govee smart lights and appliances.",
   "keywords": [
