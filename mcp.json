@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "govee": {
+            "command": "node",
+            "args": [
+                "C:/path/govee-mcp-main/dist/server.js"
+            ],
+            "env": {
+                "GOVEE_API_KEY": "your-key",
+                "GOVEE_ALLOWLIST": "device-id-1,device-id-2"
+            }
+        }
+    }
+}
